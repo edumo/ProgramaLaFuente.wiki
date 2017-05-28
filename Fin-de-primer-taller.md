@@ -22,3 +22,11 @@ Para poder avanzar la conceptualización del proyecto se ha desarrollado un simu
 - Sistema de visualización: contaminación, consumo de agua...
  
 * **Plan B** En caso de que no se pudiera acceder al sistema de control, se puede cambiar la orientación del proyecto y conseguir que la fuente produzca sonidos, que sea la fuente quien interactúe (de manera automática) con el entorno, generando sonidos en base a la disposición de los chorros, la gente que esté jugando en ese momento, etc.
+
+## Tareas de código (meter en issues para asignarlas)
+
+* Simular sistema de iluminación
+* Interfaz MIDI
+* Documentación
+* Avatares para simulación de personas
+* Ajustar físicas de partículas, ahora son muy simplistas
